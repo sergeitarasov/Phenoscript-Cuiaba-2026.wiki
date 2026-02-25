@@ -36,39 +36,15 @@ To and produce hyperlinked in natural language in HTML or Markdown formats, you 
 
 - Finally, you can also take a look at the [Introduction to Phenoscript Language](https://github.com/diegosasso/workshop_ISH2023/wiki/Introduction-to-Phenoscript-Language) to get familiar with the Phenoscript syntax. But do not worry! We will go through this during the workshop.
 
-## During the workshop: General Workflow
 
-- First, create a folder called `workshop_ish2023` on your computer.
+## 📚 Extra Links
 
-- Download this YAML configuration file: [phs-config.yaml](https://github.com/sergeitarasov/PhenoScript/blob/main/phenospy_package/phenospy/package-data/phs-config.yaml). Save it in the `workshop_ish2023` folder.
-
-- Open VS Code and go to "File", then "Open Folder" and select the `workshop_ish2023` folder. VS Code will ask "Do you trust the authors of the files in this folder?", just click "Yes, I trust the authors".
-
-- Open the YAML file on VS Code by clicking on "File" and then "Open File". Configure the YAML file following [these](https://github.com/diegosasso/workshop_ISH2023/wiki/Configure-Snippets-and-Project) instructions. You only need to do the steps from the section "Setup phs-config.yaml".
-
-- Go to "File", then "New File" and create a new file called `my_description.phs`. This will be the file where you will be writing your first semantic species description!
-
-- Then, follow the instructions presented [here](https://github.com/diegosasso/workshop_ISH2023/wiki/Quick-start). Do not worry! We will go through them together!
-
-
-## Content
-
-- [Install Phenoscript](https://github.com/diegosasso/workshop_ISH2023/wiki/Configure-Phenoscript-VS-Code)
-
-- [Install Phenospy](https://github.com/diegosasso/workshop_ISH2023/wiki/Install-Phenospy)
-
-- [Configure snippets](https://github.com/diegosasso/workshop_ISH2023/wiki/Configure-Snippets-and-Project)
-
-- [About Semantic Descriptions](https://github.com/diegosasso/workshop_ISH2023/wiki/General-Concept)
-
-- [Intro to Phenoscript Language](https://github.com/diegosasso/workshop_ISH2023/wiki/Introduction-to-Phenoscript-Language)
-
-- [Quick Start](https://github.com/diegosasso/workshop_ISH2023/wiki/Quick-start)
-
-- [Issues](https://github.com/diegosasso/workshop_ISH2023/wiki/Issues)
+1. **[Introduction to PhenoScript](https://github.com/sergeitarasov/PhenoScript/wiki/Introduction-to-Phenoscript-Language)** - Learn the syntax
+2. **[Phenoscript Wiki](https://github.com/sergeitarasov/PhenoScript/wiki)** - Hands-on exercise
+3. **[More examples](https://github.com/g-montanaro/phenoscript_grebennikovius)** - Convert your work
+4. **[Protege to view ontologies (owl files)](https://protege.stanford.edu/)** - Convert your work
 
 # Funding and Sponsorship
 
 - Academy of Finland (grants: 346294 and 339576)
 
-- International Society of Hymenopterists
