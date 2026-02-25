@@ -5,8 +5,6 @@
   <img src="https://raw.githubusercontent.com/sergeitarasov/vscode-phenoscript/main/icon.png" width="200" title="Phenoscript logo">
 </p> 
 
-# An introduction to computable phenotype descriptions of Hymenoptera
-
 
 ## Workshop Plan
 
@@ -14,11 +12,8 @@
 * Setting up Phenoscpy python package for converting decriptions to natural languge
 * Exploring the semantic description
 
-## Getting ready for the workshop
+## Setting up Phenoscript for VS Code
 
-- First, you need to install a few software and packages.
-
-### Casual users
 If you want to just write phenoscripts without the ability to convert phenoscripts to hyperlinked text, then you need only to install [VS Code](https://code.visualstudio.com/download) and [Phenoscript for VS Code](https://github.com/sergeitarasov/vscode-phenoscript). Detailed instructions for installing the Phenoscript extension for VS Code can be found [here](https://github.com/diegosasso/workshop_ISH2023/wiki/Configure-Phenoscript-VS-Code). 
 
 ### Advanced users
