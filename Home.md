@@ -21,7 +21,7 @@ https://github.com/diegosasso/workshop_ISH2023/wiki/Configure-Phenoscript-VS-Cod
 
 ### Getting started
 
-1. Download the GitHub repository (click the green **Code** button)
+1. Download the GitHub repository for this workshop [here](https://github.com/sergeitarasov/Phenoscript-Cuiaba-2026) (click the green **Code** button)
 
 2. Configure the file `main/phs-config.yaml`:
    - Open it in VS Code
