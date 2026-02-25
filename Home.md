@@ -38,10 +38,11 @@ To and produce hyperlinked in natural language in HTML or Markdown formats, you 
 ## 📚 Extra Links
 
 1. [Intro to Ontologies and main concepts](https://github.com/diegosasso/workshop_ISH2023/wiki/General-Concept)
+1. [Read Grebennikovius paper](https://bdj.pensoft.net/article/121562/)
 1. **[Introduction to PhenoScript](https://github.com/sergeitarasov/PhenoScript/wiki/Introduction-to-Phenoscript-Language)** - Learn the syntax
 2. **[Phenoscript Wiki](https://github.com/sergeitarasov/PhenoScript/wiki)** - Hands-on exercise
-3. **[More examples](https://github.com/g-montanaro/phenoscript_grebennikovius)** - Convert your work
-4. **[Protege to view ontologies (owl files)](https://protege.stanford.edu/)** - Convert your work
+3. **[More examples](https://github.com/g-montanaro/phenoscript_grebennikovius)**
+4. **[Protege to view ontologies (owl files)](https://protege.stanford.edu/)** 
 
 # Funding and Sponsorship
 
