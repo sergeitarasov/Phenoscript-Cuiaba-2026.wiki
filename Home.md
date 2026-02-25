@@ -32,7 +32,9 @@ To start wiring Phenoscirpt:
 
 To and produce hyperlinked in natural language in HTML or Markdown formats, you also need to install [Python](https://www.python.org/downloads/), [pip](https://pypi.org/project/pip/), and [Phenospy](https://github.com/sergeitarasov/PhenoScript). Detailed instructions for installing Python, pip, and Phenospy can be found [here](https://github.com/diegosasso/workshop_ISH2023/wiki/Install-Phenospy). 
 
+## Exploring the semantic description
 
+Install [Protege](https://protege.stanford.edu/) to view traditional ontology files. Open the final ontology file output/grebennikovius-final.ttl to see the graph structure. As a homeworks to get familiar with ontologies go throug [Pizza ontology tutorial](https://www.michaeldebellis.com/post/new-protege-pizza-tutorial) -- highly recommended, but it takes seveal hours
 
 
 ## 📚 Extra Links
