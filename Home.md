@@ -36,11 +36,15 @@ Open `main/phenotypes/phs-config.yaml` in VS Code and fill in:
 
 ### Step 4 — Write Your Descriptions
 
+Before starting, read the introduction to the PhenoScript language:
+https://github.com/sergeitarasov/PhenoScript/wiki/Introduction-to-Phenoscript-Language
+
 An example description is available at:
 `main/phenotypes/grebennikovius_descriptions.phs`
 
-Before starting, read the introduction to the PhenoScript language:
-https://github.com/sergeitarasov/PhenoScript/wiki/Introduction-to-Phenoscript-Language
+Your descriptions will be in the file:
+`main/phenotypes/test_description.phs`
+
 
 ---
 
