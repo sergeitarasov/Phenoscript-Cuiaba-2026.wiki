@@ -62,6 +62,20 @@ This part uses Docker to run the full pipeline. Docker bundles all required tool
 
 After installation, **start Docker Desktop** and wait until it shows a green "Engine running" status.
 
+
+**Linux** — install Docker Engine (no Desktop needed):
+
+```bash
+curl -fsSL https://get.docker.com | sh
+sudo usermod -aG docker $USER
+```
+
+Then **log out and back in**, and verify the installation:
+
+```bash
+docker run hello-world
+```
+
 ### Step 6 — Run the Pipeline
 
 Open the unzipped repository folder and run the script for your operating system:
