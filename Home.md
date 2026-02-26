@@ -58,7 +58,6 @@ This part uses Docker to run the full pipeline. Docker bundles all required tool
 |---|---|
 | Windows | https://docs.docker.com/desktop/install/windows-install/ |
 | macOS | https://docs.docker.com/desktop/install/mac-install/ |
-| Linux | https://docs.docker.com/desktop/install/linux-install/ |
 
 After installation, **start Docker Desktop** and wait until it shows a green "Engine running" status.
 
